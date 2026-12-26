@@ -20,6 +20,8 @@ path_append() {
 # User-installed tools.
 path_prepend "$HOME/.local/bin"
 path_prepend "$HOME/.bun/bin"
+export PNPM_HOME="${PNPM_HOME:-$HOME/Library/pnpm}"
+path_prepend "$PNPM_HOME/bin"
 
 # Homebrew.
 if [[ -d "/opt/homebrew/bin" ]]; then
